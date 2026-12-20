@@ -1,0 +1,7 @@
+scenario,source,shock,standardized_spillover_score
+Employment Crisis,unemployment,3,9.98771452280195
+Monetary Tightening,interest_rate,1,8.934181169189781
+Inflation Crisis,inflation,2,7.687545592092058
+Oil Market Crash,crude_oil,-40,6.948729517636151
+Global Energy Crisis,crude_oil,30,5.211547138227113
+Currency Crisis,usd_inr,10,4.539145858142592

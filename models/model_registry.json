@@ -1,0 +1,23 @@
+{
+    "crude_oil": {
+        "model": "Ridge",
+        "path": "models/final_crude_oil.joblib"
+    },
+    "brent_oil": {
+        "model": "Ridge",
+        "path": "models/final_brent_oil.joblib"
+    },
+    "usd_inr": {
+        "model": "Zero Change"
+    },
+    "inflation": {
+        "model": "Random Forest",
+        "path": "models/final_inflation.joblib"
+    },
+    "unemployment": {
+        "model": "Zero Change"
+    },
+    "interest_rate": {
+        "model": "Zero Change"
+    }
+}

@@ -1,0 +1,469 @@
+scenario,source,shock,month,indicator,response,standardized_response
+Global Energy Crisis,crude_oil,30,0,crude_oil,30.0,2.887122459269758
+Global Energy Crisis,crude_oil,30,1,crude_oil,9.912856193419525,0.9539876583844277
+Global Energy Crisis,crude_oil,30,2,crude_oil,-0.7645374590916358,-0.07357710896988319
+Global Energy Crisis,crude_oil,30,3,crude_oil,-1.3446798220622977,-0.12940851049343072
+Global Energy Crisis,crude_oil,30,4,crude_oil,-0.19515445091390177,-0.018781159941999442
+Global Energy Crisis,crude_oil,30,5,crude_oil,0.25310016955712156,0.024357706132444982
+Global Energy Crisis,crude_oil,30,6,crude_oil,0.20313703836118951,0.01954938352540442
+Global Energy Crisis,crude_oil,30,7,crude_oil,0.08594147722519545,0.008270785635989406
+Global Energy Crisis,crude_oil,30,8,crude_oil,0.030710368711307487,0.00295548650796237
+Global Energy Crisis,crude_oil,30,9,crude_oil,0.01679864711317453,0.0016166583788597756
+Global Energy Crisis,crude_oil,30,10,crude_oil,0.013363441219191138,0.0012860630425685989
+Global Energy Crisis,crude_oil,30,11,crude_oil,0.009990065563508226,0.0009614180885993996
+Global Energy Crisis,crude_oil,30,12,crude_oil,0.006518427206229583,0.0006273165862073483
+Global Energy Crisis,crude_oil,30,0,brent_oil,0.0,0.0
+Global Energy Crisis,crude_oil,30,1,brent_oil,12.09820295793494,1.1649532456441885
+Global Energy Crisis,crude_oil,30,2,brent_oil,-0.2606240327365881,-0.025095860425306496
+Global Energy Crisis,crude_oil,30,3,brent_oil,-1.3752415048323658,-0.1324239690943758
+Global Energy Crisis,crude_oil,30,4,brent_oil,-0.2874797097885451,-0.027681831933176592
+Global Energy Crisis,crude_oil,30,5,brent_oil,0.2220423211660152,0.021380772302473525
+Global Energy Crisis,crude_oil,30,6,brent_oil,0.20435669224137248,0.01967779782860687
+Global Energy Crisis,crude_oil,30,7,brent_oil,0.09021179083373794,0.008686622210963143
+Global Energy Crisis,crude_oil,30,8,brent_oil,0.031387506096714264,0.0030223478005104785
+Global Energy Crisis,crude_oil,30,9,brent_oil,0.015842116990512013,0.001525460076189867
+Global Energy Crisis,crude_oil,30,10,brent_oil,0.012521117491632181,0.0012056762902462434
+Global Energy Crisis,crude_oil,30,11,brent_oil,0.009580376813204002,0.0009225081693406607
+Global Energy Crisis,crude_oil,30,12,brent_oil,0.006345515443366065,0.0006110187468946551
+Global Energy Crisis,crude_oil,30,0,usd_inr,0.0,0.0
+Global Energy Crisis,crude_oil,30,1,usd_inr,-0.3166510706597933,-0.1925921364834889
+Global Energy Crisis,crude_oil,30,2,usd_inr,-0.1337310823137653,-0.0813373370359732
+Global Energy Crisis,crude_oil,30,3,usd_inr,0.059052654394331855,0.03591674852425994
+Global Energy Crisis,crude_oil,30,4,usd_inr,0.04498236206073478,0.027358976539379694
+Global Energy Crisis,crude_oil,30,5,usd_inr,0.0038212940865030237,0.002324170863271888
+Global Energy Crisis,crude_oil,30,6,usd_inr,-0.008999625339167941,-0.005473712967430611
+Global Energy Crisis,crude_oil,30,7,usd_inr,-0.006251559553726742,-0.00380229635193486
+Global Energy Crisis,crude_oil,30,8,usd_inr,-0.0023161870571989243,-0.0014087412144600292
+Global Energy Crisis,crude_oil,30,9,usd_inr,-0.0007068137000547976,-0.0004298951533803799
+Global Energy Crisis,crude_oil,30,10,usd_inr,-0.0004005478295692053,-0.0002436194581620051
+Global Energy Crisis,crude_oil,30,11,usd_inr,-0.0003549064387268467,-0.0002158596500044263
+Global Energy Crisis,crude_oil,30,12,usd_inr,-0.0002730375139576031,-0.00016606568878376496
+Global Energy Crisis,crude_oil,30,0,inflation,0.0,0.0
+Global Energy Crisis,crude_oil,30,1,inflation,0.1077765876069609,0.35481620967223987
+Global Energy Crisis,crude_oil,30,2,inflation,0.1304491725234362,0.4294576584521249
+Global Energy Crisis,crude_oil,30,3,inflation,0.02051824388315568,0.06754904460606355
+Global Energy Crisis,crude_oil,30,4,inflation,-0.012946211184142896,-0.04262081110533567
+Global Energy Crisis,crude_oil,30,5,inflation,-0.007247769863458455,-0.023860713060495194
+Global Energy Crisis,crude_oil,30,6,inflation,0.00019141933071015036,0.0006301802913658579
+Global Energy Crisis,crude_oil,30,7,inflation,0.0019203354449493638,0.006322023725236041
+Global Energy Crisis,crude_oil,30,8,inflation,0.001180796800088886,0.0038873548912917015
+Global Energy Crisis,crude_oil,30,9,inflation,0.0004485188303725772,0.0014765892564698878
+Global Energy Crisis,crude_oil,30,10,inflation,0.0001698535009503834,0.0005591824416129762
+Global Energy Crisis,crude_oil,30,11,inflation,0.0001093002242127408,0.00035983224309270957
+Global Energy Crisis,crude_oil,30,12,inflation,8.807139591653574e-05,0.0002899438511971418
+Global Energy Crisis,crude_oil,30,0,unemployment,0.0,0.0
+Global Energy Crisis,crude_oil,30,1,unemployment,-0.5776957992109182,-0.8233507077190579
+Global Energy Crisis,crude_oil,30,2,unemployment,-0.0391981470031717,-0.05586646487722484
+Global Energy Crisis,crude_oil,30,3,unemployment,0.10102274183326573,0.1439808738400932
+Global Energy Crisis,crude_oil,30,4,unemployment,0.06746985332188671,0.09616021365942895
+Global Energy Crisis,crude_oil,30,5,unemployment,0.02518519284989927,0.03589475011819269
+Global Energy Crisis,crude_oil,30,6,unemployment,0.008693069244231584,0.012389642999421656
+Global Energy Crisis,crude_oil,30,7,unemployment,0.005449242482389599,0.00776643635030164
+Global Energy Crisis,crude_oil,30,8,unemployment,0.004591861500594913,0.006544469288900558
+Global Energy Crisis,crude_oil,30,9,unemployment,0.003378768347763294,0.004815529754845903
+Global Energy Crisis,crude_oil,30,10,unemployment,0.0021512424109674973,0.0030660201510287633
+Global Energy Crisis,crude_oil,30,11,unemployment,0.001295003288754482,0.0018456805047758755
+Global Energy Crisis,crude_oil,30,12,unemployment,0.0007929420208863512,0.0011301265734816137
+Global Energy Crisis,crude_oil,30,0,interest_rate,0.0,0.0
+Global Energy Crisis,crude_oil,30,1,interest_rate,-0.07148063196157349,-0.41573015641553407
+Global Energy Crisis,crude_oil,30,2,interest_rate,-0.04798471398912053,-0.27907829162696474
+Global Energy Crisis,crude_oil,30,3,interest_rate,-0.03976158001909102,-0.23125268239866312
+Global Energy Crisis,crude_oil,30,4,interest_rate,-0.027225158060425737,-0.15834106258297945
+Global Energy Crisis,crude_oil,30,5,interest_rate,-0.016453179740522874,-0.09569141737215694
+Global Energy Crisis,crude_oil,30,6,interest_rate,-0.009768392858152718,-0.05681280900022447
+Global Energy Crisis,crude_oil,30,7,interest_rate,-0.006058817161785209,-0.03523797897752442
+Global Energy Crisis,crude_oil,30,8,interest_rate,-0.00389666162762869,-0.022662918660586853
+Global Energy Crisis,crude_oil,30,9,interest_rate,-0.0025167421518273547,-0.014637330137193183
+Global Energy Crisis,crude_oil,30,10,interest_rate,-0.0016071562469447342,-0.00934719377251333
+Global Energy Crisis,crude_oil,30,11,interest_rate,-0.0010173640511822932,-0.0059169722556023955
+Global Energy Crisis,crude_oil,30,12,interest_rate,-0.000643260992376198,-0.0037411951410884214
+Oil Market Crash,crude_oil,-40,0,crude_oil,-40.0,-3.849496612359677
+Oil Market Crash,crude_oil,-40,1,crude_oil,-13.217141591226033,-1.2719835445125702
+Oil Market Crash,crude_oil,-40,2,crude_oil,1.0193832787888477,0.09810281195984424
+Oil Market Crash,crude_oil,-40,3,crude_oil,1.792906429416397,0.17254468065790762
+Oil Market Crash,crude_oil,-40,4,crude_oil,0.260205934551869,0.02504154658933259
+Oil Market Crash,crude_oil,-40,5,crude_oil,-0.3374668927428287,-0.03247694150992664
+Oil Market Crash,crude_oil,-40,6,crude_oil,-0.270849384481586,-0.02606584470053923
+Oil Market Crash,crude_oil,-40,7,crude_oil,-0.1145886363002606,-0.011027714181319209
+Oil Market Crash,crude_oil,-40,8,crude_oil,-0.04094715828174332,-0.003940648677283161
+Oil Market Crash,crude_oil,-40,9,crude_oil,-0.02239819615089937,-0.002155544505146367
+Oil Market Crash,crude_oil,-40,10,crude_oil,-0.017817921625588182,-0.0017147507234247985
+Oil Market Crash,crude_oil,-40,11,crude_oil,-0.013320087418010967,-0.0012818907847991995
+Oil Market Crash,crude_oil,-40,12,crude_oil,-0.008691236274972777,-0.0008364221149431312
+Oil Market Crash,crude_oil,-40,0,brent_oil,0.0,0.0
+Oil Market Crash,crude_oil,-40,1,brent_oil,-16.130937277246588,-1.5532709941922511
+Oil Market Crash,crude_oil,-40,2,brent_oil,0.34749871031545077,0.033461147233741995
+Oil Market Crash,crude_oil,-40,3,brent_oil,1.8336553397764879,0.17656529212583438
+Oil Market Crash,crude_oil,-40,4,brent_oil,0.3833062797180601,0.036909109244235454
+Oil Market Crash,crude_oil,-40,5,brent_oil,-0.2960564282213536,-0.028507696403298033
+Oil Market Crash,crude_oil,-40,6,brent_oil,-0.27247558965516333,-0.02623706377147583
+Oil Market Crash,crude_oil,-40,7,brent_oil,-0.12028238777831725,-0.011582162947950857
+Oil Market Crash,crude_oil,-40,8,brent_oil,-0.04185000812895235,-0.004029797067347305
+Oil Market Crash,crude_oil,-40,9,brent_oil,-0.021122822654016018,-0.0020339467682531564
+Oil Market Crash,crude_oil,-40,10,brent_oil,-0.01669482332217624,-0.0016075683869949911
+Oil Market Crash,crude_oil,-40,11,brent_oil,-0.01277383575093867,-0.0012300108924542144
+Oil Market Crash,crude_oil,-40,12,brent_oil,-0.008460687257821418,-0.0008146916625262068
+Oil Market Crash,crude_oil,-40,0,usd_inr,0.0,0.0
+Oil Market Crash,crude_oil,-40,1,usd_inr,0.4222014275463911,0.25678951531131855
+Oil Market Crash,crude_oil,-40,2,usd_inr,0.17830810975168704,0.10844978271463093
+Oil Market Crash,crude_oil,-40,3,usd_inr,-0.07873687252577581,-0.04788899803234659
+Oil Market Crash,crude_oil,-40,4,usd_inr,-0.05997648274764637,-0.036478635385839585
+Oil Market Crash,crude_oil,-40,5,usd_inr,-0.005095058782004032,-0.0030988944843625176
+Oil Market Crash,crude_oil,-40,6,usd_inr,0.011999500452223921,0.007298283956574148
+Oil Market Crash,crude_oil,-40,7,usd_inr,0.008335412738302322,0.00506972846924648
+Oil Market Crash,crude_oil,-40,8,usd_inr,0.003088249409598566,0.001878321619280039
+Oil Market Crash,crude_oil,-40,9,usd_inr,0.0009424182667397301,0.0005731935378405066
+Oil Market Crash,crude_oil,-40,10,usd_inr,0.0005340637727589404,0.0003248259442160068
+Oil Market Crash,crude_oil,-40,11,usd_inr,0.0004732085849691289,0.0002878128666725684
+Oil Market Crash,crude_oil,-40,12,usd_inr,0.00036405001861013745,0.00022142091837835327
+Oil Market Crash,crude_oil,-40,0,inflation,0.0,0.0
+Oil Market Crash,crude_oil,-40,1,inflation,-0.1437021168092812,-0.47308827956298644
+Oil Market Crash,crude_oil,-40,2,inflation,-0.1739322300312483,-0.5726102112695
+Oil Market Crash,crude_oil,-40,3,inflation,-0.02735765851087424,-0.09006539280808473
+Oil Market Crash,crude_oil,-40,4,inflation,0.017261614912190526,0.05682774814044756
+Oil Market Crash,crude_oil,-40,5,inflation,0.009663693151277939,0.031814284080660254
+Oil Market Crash,crude_oil,-40,6,inflation,-0.0002552257742802005,-0.0008402403884878105
+Oil Market Crash,crude_oil,-40,7,inflation,-0.0025604472599324852,-0.008429364966981389
+Oil Market Crash,crude_oil,-40,8,inflation,-0.001574395733451848,-0.0051831398550556025
+Oil Market Crash,crude_oil,-40,9,inflation,-0.0005980251071634363,-0.001968785675293184
+Oil Market Crash,crude_oil,-40,10,inflation,-0.00022647133460051118,-0.0007455765888173015
+Oil Market Crash,crude_oil,-40,11,inflation,-0.0001457336322836544,-0.00047977632412361283
+Oil Market Crash,crude_oil,-40,12,inflation,-0.00011742852788871432,-0.00038659180159618915
+Oil Market Crash,crude_oil,-40,0,unemployment,0.0,0.0
+Oil Market Crash,crude_oil,-40,1,unemployment,0.7702610656145575,1.0978009436254106
+Oil Market Crash,crude_oil,-40,2,unemployment,0.052264196004228936,0.07448861983629979
+Oil Market Crash,crude_oil,-40,3,unemployment,-0.13469698911102096,-0.19197449845345757
+Oil Market Crash,crude_oil,-40,4,unemployment,-0.08995980442918228,-0.12821361821257193
+Oil Market Crash,crude_oil,-40,5,unemployment,-0.03358025713319903,-0.04785966682425692
+Oil Market Crash,crude_oil,-40,6,unemployment,-0.01159075899230878,-0.016519523999228878
+Oil Market Crash,crude_oil,-40,7,unemployment,-0.007265656643186132,-0.010355248467068853
+Oil Market Crash,crude_oil,-40,8,unemployment,-0.006122482000793217,-0.00872595905186741
+Oil Market Crash,crude_oil,-40,9,unemployment,-0.004505024463684392,-0.006420706339794536
+Oil Market Crash,crude_oil,-40,10,unemployment,-0.00286832321462333,-0.004088026868038351
+Oil Market Crash,crude_oil,-40,11,unemployment,-0.0017266710516726427,-0.0024609073397011674
+Oil Market Crash,crude_oil,-40,12,unemployment,-0.0010572560278484682,-0.0015068354313088183
+Oil Market Crash,crude_oil,-40,0,interest_rate,0.0,0.0
+Oil Market Crash,crude_oil,-40,1,interest_rate,0.09530750928209798,0.5543068752207121
+Oil Market Crash,crude_oil,-40,2,interest_rate,0.0639796186521607,0.372104388835953
+Oil Market Crash,crude_oil,-40,3,interest_rate,0.05301544002545469,0.30833690986488416
+Oil Market Crash,crude_oil,-40,4,interest_rate,0.036300210747234316,0.21112141677730595
+Oil Market Crash,crude_oil,-40,5,interest_rate,0.021937572987363832,0.12758855649620926
+Oil Market Crash,crude_oil,-40,6,interest_rate,0.01302452381087029,0.07575041200029929
+Oil Market Crash,crude_oil,-40,7,interest_rate,0.008078422882380278,0.04698397197003256
+Oil Market Crash,crude_oil,-40,8,interest_rate,0.005195548836838253,0.030217224880782465
+Oil Market Crash,crude_oil,-40,9,interest_rate,0.0033556562024364732,0.019516440182924245
+Oil Market Crash,crude_oil,-40,10,interest_rate,0.0021428749959263122,0.012462925030017773
+Oil Market Crash,crude_oil,-40,11,interest_rate,0.0013564854015763908,0.007889296340803193
+Oil Market Crash,crude_oil,-40,12,interest_rate,0.000857681323168264,0.004988260188117895
+Currency Crisis,usd_inr,10,0,crude_oil,0.0,0.0
+Currency Crisis,usd_inr,10,1,crude_oil,-4.686009517417342,-0.4509694440695816
+Currency Crisis,usd_inr,10,2,crude_oil,-0.7107410633571599,-0.06839988289145754
+Currency Crisis,usd_inr,10,3,crude_oil,0.8427500852818834,0.08110408995896098
+Currency Crisis,usd_inr,10,4,crude_oil,0.5340351957522805,0.051394166923231024
+Currency Crisis,usd_inr,10,5,crude_oil,0.06556996233981072,0.006310283697491324
+Currency Crisis,usd_inr,10,6,crude_oil,-0.08542867559030898,-0.008221434932081707
+Currency Crisis,usd_inr,10,7,crude_oil,-0.06538546942944574,-0.0062925285766549655
+Currency Crisis,usd_inr,10,8,crude_oil,-0.026401891055191567,-0.00254084975442123
+Currency Crisis,usd_inr,10,9,crude_oil,-0.008982449328742934,-0.0008644477065422095
+Currency Crisis,usd_inr,10,10,crude_oil,-0.004961649237327859,-0.0004774962982702642
+Currency Crisis,usd_inr,10,11,crude_oil,-0.00407344245449958,-0.0003920175732309556
+Currency Crisis,usd_inr,10,12,crude_oil,-0.0030694377722416495,-0.0002953947576523266
+Currency Crisis,usd_inr,10,0,brent_oil,0.0,0.0
+Currency Crisis,usd_inr,10,1,brent_oil,-8.159255347896355,-0.7856663533105422
+Currency Crisis,usd_inr,10,2,brent_oil,-1.4267711941080146,-0.13738583648719643
+Currency Crisis,usd_inr,10,3,brent_oil,0.7534715967743787,0.07255285642131826
+Currency Crisis,usd_inr,10,4,brent_oil,0.5914047247960834,0.056947205798744904
+Currency Crisis,usd_inr,10,5,brent_oil,0.10894925956995628,0.010490879842886684
+Currency Crisis,usd_inr,10,6,brent_oil,-0.07301834714808075,-0.007031040956867057
+Currency Crisis,usd_inr,10,7,brent_oil,-0.06564925050303748,-0.006321460113831325
+Currency Crisis,usd_inr,10,8,brent_oil,-0.027825488109049553,-0.0026793559999760555
+Currency Crisis,usd_inr,10,9,brent_oil,-0.00920539858797327,-0.0008864009803600089
+Currency Crisis,usd_inr,10,10,brent_oil,-0.0046534247465094426,-0.00044808491646700576
+Currency Crisis,usd_inr,10,11,brent_oil,-0.0038083799956159493,-0.000366714350219207
+Currency Crisis,usd_inr,10,12,brent_oil,-0.0029444729500870555,-0.0002835275066753331
+Currency Crisis,usd_inr,10,0,usd_inr,10.0,6.0821564911241985
+Currency Crisis,usd_inr,10,1,usd_inr,3.0591035538453655,1.8605946537041693
+Currency Crisis,usd_inr,10,2,usd_inr,0.8491606714623,0.5164728089941811
+Currency Crisis,usd_inr,10,3,usd_inr,0.13491654898845057,0.08205835641901806
+Currency Crisis,usd_inr,10,4,usd_inr,-0.02014814490672981,-0.012254417032857767
+Currency Crisis,usd_inr,10,5,usd_inr,-0.019129418750457615,-0.011634811842452873
+Currency Crisis,usd_inr,10,6,usd_inr,-0.0027606827783115124,-0.001679090468004215
+Currency Crisis,usd_inr,10,7,usd_inr,0.0025268829547028457,0.0015368897565257006
+Currency Crisis,usd_inr,10,8,usd_inr,0.0018905168095646478,0.0011498419084873034
+Currency Crisis,usd_inr,10,9,usd_inr,0.0006855330740811482,0.00041695194364029816
+Currency Crisis,usd_inr,10,10,usd_inr,0.00019970020795022895,0.00012146079160633373
+Currency Crisis,usd_inr,10,11,usd_inr,0.00011754275826228965,7.149134501496275e-05
+Currency Crisis,usd_inr,10,12,usd_inr,0.00010872580333482511,6.612873505055996e-05
+Currency Crisis,usd_inr,10,0,inflation,0.0,0.0
+Currency Crisis,usd_inr,10,1,inflation,-0.2477054968252806,-0.8154825407818777
+Currency Crisis,usd_inr,10,2,inflation,-0.20583794102662817,-0.6776484546731854
+Currency Crisis,usd_inr,10,3,inflation,-0.07842452310647627,-0.2581849421274097
+Currency Crisis,usd_inr,10,4,inflation,-0.011930272640131846,-0.03927619358264605
+Currency Crisis,usd_inr,10,5,inflation,0.003984877469455722,0.013118796494808186
+Currency Crisis,usd_inr,10,6,inflation,0.002448967412688082,0.008062357087697364
+Currency Crisis,usd_inr,10,7,inflation,-3.704122441861985e-05,-0.00012194510089485023
+Currency Crisis,usd_inr,10,8,inflation,-0.0006075000807422374,-0.001999978667079442
+Currency Crisis,usd_inr,10,9,inflation,-0.0003658480876361423,-0.001204425141425702
+Currency Crisis,usd_inr,10,10,inflation,-0.00013346276125521286,-0.00043937883108397115
+Currency Crisis,usd_inr,10,11,inflation,-4.900726891256981e-05,-0.0001613390606256599
+Currency Crisis,usd_inr,10,12,inflation,-3.260907379644706e-05,-0.00010735381609568073
+Currency Crisis,usd_inr,10,0,unemployment,0.0,0.0
+Currency Crisis,usd_inr,10,1,unemployment,0.28146269966370774,0.4011497284231085
+Currency Crisis,usd_inr,10,2,unemployment,0.1122291852203722,0.15995265882864723
+Currency Crisis,usd_inr,10,3,unemployment,-0.015013072198472623,-0.021397115292397524
+Currency Crisis,usd_inr,10,4,unemployment,-0.039769993210917606,-0.056681478558295674
+Currency Crisis,usd_inr,10,5,unemployment,-0.022490302692977485,-0.03205390564441009
+Currency Crisis,usd_inr,10,6,unemployment,-0.007700854369548043,-0.010975506319882115
+Currency Crisis,usd_inr,10,7,unemployment,-0.002483386484976235,-0.0035394026107477415
+Currency Crisis,usd_inr,10,8,unemployment,-0.0016059970874181045,-0.002288918909098156
+Currency Crisis,usd_inr,10,9,unemployment,-0.0014029539562631008,-0.001999535282001831
+Currency Crisis,usd_inr,10,10,unemployment,-0.0010384113610967909,-0.0014799774037311268
+Currency Crisis,usd_inr,10,11,unemployment,-0.0006578792871896815,-0.0009376308040342358
+Currency Crisis,usd_inr,10,12,unemployment,-0.0003939103211379516,-0.0005614137096544154
+Currency Crisis,usd_inr,10,0,interest_rate,0.0,0.0
+Currency Crisis,usd_inr,10,1,interest_rate,0.0023222459694318713,0.013506143603014721
+Currency Crisis,usd_inr,10,2,interest_rate,0.0013497645524045837,0.007850207994760832
+Currency Crisis,usd_inr,10,3,interest_rate,0.010587480013690845,0.061576606156814755
+Currency Crisis,usd_inr,10,4,interest_rate,0.01159803523161913,0.06745397835242863
+Currency Crisis,usd_inr,10,5,interest_rate,0.008313098447240125,0.048348841118622844
+Currency Crisis,usd_inr,10,6,interest_rate,0.005028939879087436,0.029248229977334898
+Currency Crisis,usd_inr,10,7,interest_rate,0.0029721787631847977,0.01728614182899209
+Currency Crisis,usd_inr,10,8,interest_rate,0.001842239095166283,0.010714431674303172
+Currency Crisis,usd_inr,10,9,interest_rate,0.0011867042845334934,0.006901852212125205
+Currency Crisis,usd_inr,10,10,interest_rate,0.0007671668800079826,0.004461829705058965
+Currency Crisis,usd_inr,10,11,interest_rate,0.0004897956491411483,0.0028486432791831086
+Currency Crisis,usd_inr,10,12,interest_rate,0.00030987387594986327,0.001802221264453531
+Inflation Crisis,inflation,2,0,crude_oil,0.0,0.0
+Inflation Crisis,inflation,2,1,crude_oil,-7.165983900161097,-0.6896357686973533
+Inflation Crisis,inflation,2,2,crude_oil,-3.592351222677575,-0.34571859655258674
+Inflation Crisis,inflation,2,3,crude_oil,0.04473482392378758,0.004305163828728174
+Inflation Crisis,inflation,2,4,crude_oil,0.9060159712568475,0.08719263530242494
+Inflation Crisis,inflation,2,5,crude_oil,0.5421762934959072,0.052177645127855526
+Inflation Crisis,inflation,2,6,crude_oil,0.18155831220495594,0.017472702694467962
+Inflation Crisis,inflation,2,7,crude_oil,0.05209439298464349,0.005013429732932971
+Inflation Crisis,inflation,2,8,crude_oil,0.032731336476645834,0.0031499792221213216
+Inflation Crisis,inflation,2,9,crude_oil,0.030477391353445606,0.0029330653692162243
+Inflation Crisis,inflation,2,10,crude_oil,0.023261469333200495,0.0022386236849165956
+Inflation Crisis,inflation,2,11,crude_oil,0.014801621329706409,0.001424469779153389
+Inflation Crisis,inflation,2,12,crude_oil,0.008794846295183642,0.0008463932754883372
+Inflation Crisis,inflation,2,0,brent_oil,0.0,0.0
+Inflation Crisis,inflation,2,1,brent_oil,-9.924588217603635,-0.9556527771917048
+Inflation Crisis,inflation,2,2,brent_oil,-4.635124977509923,-0.4463228055680026
+Inflation Crisis,inflation,2,3,brent_oil,-0.34970791841008475,-0.03367387503712699
+Inflation Crisis,inflation,2,4,brent_oil,0.836203712487771,0.0805192500298925
+Inflation Crisis,inflation,2,5,brent_oil,0.5622824883495379,0.054142984048888294
+Inflation Crisis,inflation,2,6,brent_oil,0.1974151110814379,0.019009383062357266
+Inflation Crisis,inflation,2,7,brent_oil,0.05372920373537542,0.005173661782252607
+Inflation Crisis,inflation,2,8,brent_oil,0.029816843419759452,0.0028711064475845376
+Inflation Crisis,inflation,2,9,brent_oil,0.028316459525904634,0.002726632339079684
+Inflation Crisis,inflation,2,10,brent_oil,0.02236944151293129,0.0021539854790289664
+Inflation Crisis,inflation,2,11,brent_oil,0.014471322832042704,0.0013934643484300236
+Inflation Crisis,inflation,2,12,brent_oil,0.00860285788017828,0.0008283814748500488
+Inflation Crisis,inflation,2,0,usd_inr,0.0,0.0
+Inflation Crisis,inflation,2,1,usd_inr,1.2377352701411546,0.7528099607582387
+Inflation Crisis,inflation,2,2,usd_inr,0.7785951009621221,0.4735537247274272
+Inflation Crisis,inflation,2,3,usd_inr,0.2588136596526423,0.15741451800479275
+Inflation Crisis,inflation,2,4,usd_inr,0.022876118025168618,0.013913612973850258
+Inflation Crisis,inflation,2,5,usd_inr,-0.025962905295899785,-0.01579104529738997
+Inflation Crisis,inflation,2,6,usd_inr,-0.01601114117237411,-0.00973822662118611
+Inflation Crisis,inflation,2,7,usd_inr,-0.004740315376572378,-0.0028831339937595533
+Inflation Crisis,inflation,2,8,usd_inr,-0.0010815771970997532,-0.000657832176999218
+Inflation Crisis,inflation,2,9,usd_inr,-0.0007786873941645115,-0.0004736098588974271
+Inflation Crisis,inflation,2,10,usd_inr,-0.0008293014438052731,-0.0005043941159538912
+Inflation Crisis,inflation,2,11,usd_inr,-0.0006430534407393317,-0.00039111516587324763
+Inflation Crisis,inflation,2,12,usd_inr,-0.0004012182432866821,-0.00024402721427635413
+Inflation Crisis,inflation,2,0,inflation,2.0,6.584291032968714
+Inflation Crisis,inflation,2,1,inflation,0.4781508088281797,1.5741420414870606
+Inflation Crisis,inflation,2,2,inflation,-0.020543109335829014,-0.06763090529459742
+Inflation Crisis,inflation,2,3,inflation,-0.0705749681146573,-0.23234306485469547
+Inflation Crisis,inflation,2,4,inflation,-0.025592401473706998,-0.08425390976773214
+Inflation Crisis,inflation,2,5,inflation,0.00131717992556417,0.004336347986349281
+Inflation Crisis,inflation,2,6,inflation,0.005536007195957016,0.018225341269395026
+Inflation Crisis,inflation,2,7,inflation,0.002859588233320181,0.009414180581316458
+Inflation Crisis,inflation,2,8,inflation,0.0008699014418517255,0.0028638421315754356
+Inflation Crisis,inflation,2,9,inflation,0.0002885319445756111,0.0009498891476971111
+Inflation Crisis,inflation,2,10,inflation,0.00022824598360981282,0.0007514189915966072
+Inflation Crisis,inflation,2,11,inflation,0.00020443616061970133,0.0006730335895914256
+Inflation Crisis,inflation,2,12,inflation,0.00014635575443928755,0.00048182444078898604
+Inflation Crisis,inflation,2,0,unemployment,0.0,0.0
+Inflation Crisis,inflation,2,1,unemployment,0.3569588051985858,0.5087492159164906
+Inflation Crisis,inflation,2,2,unemployment,0.35108804787767367,0.5003820230069658
+Inflation Crisis,inflation,2,3,unemployment,0.1649539280365926,0.23509766485316036
+Inflation Crisis,inflation,2,4,unemployment,0.045744923806800536,0.0651971425832237
+Inflation Crisis,inflation,2,5,unemployment,0.01267540080234714,0.01806539053164365
+Inflation Crisis,inflation,2,6,unemployment,0.010818701157482843,0.015419162242102973
+Inflation Crisis,inflation,2,7,unemployment,0.010656695712273847,0.015188266850186738
+Inflation Crisis,inflation,2,8,unemployment,0.007879197206365011,0.011229686289877472
+Inflation Crisis,inflation,2,9,unemployment,0.004859193833174943,0.006925479961864776
+Inflation Crisis,inflation,2,10,unemployment,0.0028542175513574736,0.004067923021258345
+Inflation Crisis,inflation,2,11,unemployment,0.0017428721300446698,0.0024839976397546567
+Inflation Crisis,inflation,2,12,unemployment,0.0011153408034364906,0.0015896197291233852
+Inflation Crisis,inflation,2,0,interest_rate,0.0,0.0
+Inflation Crisis,inflation,2,1,interest_rate,-0.09497733291702495,-0.5523865750200883
+Inflation Crisis,inflation,2,2,interest_rate,-0.09907834446439343,-0.5762379893859536
+Inflation Crisis,inflation,2,3,interest_rate,-0.06526280399985734,-0.37956737329298496
+Inflation Crisis,inflation,2,4,interest_rate,-0.03724116676968476,-0.21659400121953296
+Inflation Crisis,inflation,2,5,interest_rate,-0.02147947580273951,-0.12492427095492077
+Inflation Crisis,inflation,2,6,interest_rate,-0.013351264853907292,-0.07765073242558834
+Inflation Crisis,inflation,2,7,interest_rate,-0.008677195551979662,-0.05046642377213355
+Inflation Crisis,inflation,2,8,interest_rate,-0.005628033991940274,-0.032732551288005826
+Inflation Crisis,inflation,2,9,interest_rate,-0.0035879702601471267,-0.020867574845548617
+Inflation Crisis,inflation,2,10,interest_rate,-0.002265018635090017,-0.013173310386459323
+Inflation Crisis,inflation,2,11,interest_rate,-0.0014305690464885368,-0.008320165576874247
+Inflation Crisis,inflation,2,12,interest_rate,-0.000907339328345784,-0.0052770703132274735
+Employment Crisis,unemployment,3,0,crude_oil,0.0,0.0
+Employment Crisis,unemployment,3,1,crude_oil,23.283184950128557,2.2407135397615927
+Employment Crisis,unemployment,3,2,crude_oil,5.787801249116016,0.5570030325370803
+Employment Crisis,unemployment,3,3,crude_oil,-1.9998491967924974,-0.1924603177070735
+Employment Crisis,unemployment,3,4,crude_oil,-1.7625118244483835,-0.16961958243644815
+Employment Crisis,unemployment,3,5,crude_oil,-0.3978076030140343,-0.03828397550433621
+Employment Crisis,unemployment,3,6,crude_oil,0.1050982997586486,0.01011438872214199
+Employment Crisis,unemployment,3,7,crude_oil,0.0914227539656349,0.008798289542082595
+Employment Crisis,unemployment,3,8,crude_oil,0.01020732911079885,0.0009823269708315123
+Employment Crisis,unemployment,3,9,crude_oil,-0.016784032662374007,-0.001615251921888573
+Employment Crisis,unemployment,3,10,crude_oil,-0.012437019698443285,-0.0011969066299251999
+Employment Crisis,unemployment,3,11,crude_oil,-0.0049392006660063745,-0.000475335905788905
+Employment Crisis,unemployment,3,12,crude_oil,-0.0016737187269916548,-0.00016107436423993317
+Employment Crisis,unemployment,3,0,brent_oil,0.0,0.0
+Employment Crisis,unemployment,3,1,brent_oil,19.217238238901388,1.8504553227091074
+Employment Crisis,unemployment,3,2,brent_oil,6.196499214499107,0.5966697613407005
+Employment Crisis,unemployment,3,3,brent_oil,-1.804202255286007,-0.17372921254519602
+Employment Crisis,unemployment,3,4,brent_oil,-1.8705929976056408,-0.18012207196530167
+Employment Crisis,unemployment,3,5,brent_oil,-0.4942236195351424,-0.047589498345608654
+Employment Crisis,unemployment,3,6,brent_oil,0.08164251396556246,0.007861474299730824
+Employment Crisis,unemployment,3,7,brent_oil,0.09785841719472005,0.009422926786810252
+Employment Crisis,unemployment,3,8,brent_oil,0.016966707197350845,0.0016337484737338434
+Employment Crisis,unemployment,3,9,brent_oil,-0.014838660175003125,-0.0014288357859415248
+Employment Crisis,unemployment,3,10,brent_oil,-0.012584708602179582,-0.0012117995691236015
+Employment Crisis,unemployment,3,11,brent_oil,-0.00522181636812479,-0.0005028161576852292
+Employment Crisis,unemployment,3,12,brent_oil,-0.0017118721185091811,-0.0001648386117772209
+Employment Crisis,unemployment,3,0,usd_inr,0.0,0.0
+Employment Crisis,unemployment,3,1,usd_inr,-0.37521900288404747,-0.22821406939843586
+Employment Crisis,unemployment,3,2,usd_inr,-0.31883844167341824,-0.19392252976439048
+Employment Crisis,unemployment,3,3,usd_inr,0.038337026024114845,0.02331717916829674
+Employment Crisis,unemployment,3,4,usd_inr,0.1317965920885992,0.08016074980797218
+Employment Crisis,unemployment,3,5,usd_inr,0.06739061553517497,0.04098802697181197
+Employment Crisis,unemployment,3,6,usd_inr,0.011442408216531766,0.006959451740827154
+Employment Crisis,unemployment,3,7,usd_inr,-0.004688897806579727,-0.00285186102305069
+Employment Crisis,unemployment,3,8,usd_inr,-0.0031892418874283845,-0.0019397468247387738
+Employment Crisis,unemployment,3,9,usd_inr,-0.0002728768339457536,-0.00016596796068605853
+Employment Crisis,unemployment,3,10,usd_inr,0.000559656567604553,0.0003403918825456321
+Employment Crisis,unemployment,3,11,usd_inr,0.00037393860674605735,0.00022743531243024715
+Employment Crisis,unemployment,3,12,usd_inr,0.00013017511808288522,7.917454394306794e-05
+Employment Crisis,unemployment,3,0,inflation,0.0,0.0
+Employment Crisis,unemployment,3,1,inflation,0.1755136886445254,0.5778166031527057
+Employment Crisis,unemployment,3,2,inflation,0.28476952540280737,0.9375027162862305
+Employment Crisis,unemployment,3,3,inflation,0.12856059040608975,0.4232401713019902
+Employment Crisis,unemployment,3,4,inflation,0.005783579839711078,0.019040386438534142
+Employment Crisis,unemployment,3,5,inflation,-0.020491240410662602,-0.06746014524516596
+Employment Crisis,unemployment,3,6,inflation,-0.010243823833761531,-0.033724158705973624
+Employment Crisis,unemployment,3,7,inflation,-0.0013039437267272024,-0.004292772493692863
+Employment Crisis,unemployment,3,8,inflation,0.000898805960698942,0.002959000013704437
+Employment Crisis,unemployment,3,9,inflation,0.00045922922639687853,0.0015118494387210634
+Employment Crisis,unemployment,3,10,inflation,-2.2021334577734392e-05,-7.249743789709022e-05
+Employment Crisis,unemployment,3,11,inflation,-0.00012125623006677429,-0.00039919315416012667
+Employment Crisis,unemployment,3,12,inflation,-7.036881088842673e-05,-0.00023166436526666966
+Employment Crisis,unemployment,3,0,unemployment,3.0,4.2756968746026
+Employment Crisis,unemployment,3,1,unemployment,-0.5345474525709432,-0.7618542907614544
+Employment Crisis,unemployment,3,2,unemployment,-0.5368655499234578,-0.7651581179631782
+Employment Crisis,unemployment,3,3,unemployment,-0.0820028861786708,-0.11687316138084515
+Employment Crisis,unemployment,3,4,unemployment,0.05250450670966331,0.07483111841368621
+Employment Crisis,unemployment,3,5,unemployment,0.029158939136052435,0.04155826164358228
+Employment Crisis,unemployment,3,6,unemployment,-0.0002454891871827368,-0.00034987911679532015
+Employment Crisis,unemployment,3,7,unemployment,-0.006955971595180693,-0.009913875336446184
+Employment Crisis,unemployment,3,8,unemployment,-0.004129954548070299,-0.005886144584478324
+Employment Crisis,unemployment,3,9,unemployment,-0.0014204194053346298,-0.00202442760400472
+Employment Crisis,unemployment,3,10,unemployment,-0.0004638435334226809,-0.0006610847820533277
+Employment Crisis,unemployment,3,11,unemployment,-0.0003086493805190813,-0.00043989706387782146
+Employment Crisis,unemployment,3,12,unemployment,-0.00027064564371453417,-0.00038573291098501416
+Employment Crisis,unemployment,3,0,interest_rate,0.0,0.0
+Employment Crisis,unemployment,3,1,interest_rate,0.10339870390141881,0.6013651273985475
+Employment Crisis,unemployment,3,2,interest_rate,0.06774284111337146,0.39399122754306787
+Employment Crisis,unemployment,3,3,interest_rate,0.026107749993109292,0.15184223600775873
+Employment Crisis,unemployment,3,4,interest_rate,0.006334874291555001,0.03684352261346366
+Employment Crisis,unemployment,3,5,interest_rate,0.0024134817152073784,0.0140367691699841
+Employment Crisis,unemployment,3,6,interest_rate,0.0025638064826754886,0.014911055495911409
+Employment Crisis,unemployment,3,7,interest_rate,0.002325919108708878,0.013527506519433631
+Employment Crisis,unemployment,3,8,interest_rate,0.001602404740637301,0.009319559091534846
+Employment Crisis,unemployment,3,9,interest_rate,0.0009595330042399988,0.005580627856689992
+Employment Crisis,unemployment,3,10,interest_rate,0.0005666469601619791,0.0032956092149152407
+Employment Crisis,unemployment,3,11,interest_rate,0.00035193236343422743,0.0020468327221400697
+Employment Crisis,unemployment,3,12,interest_rate,0.000227025782238189,0.001320378141186256
+Monetary Tightening,interest_rate,1,0,crude_oil,0.0,0.0
+Monetary Tightening,interest_rate,1,1,crude_oil,7.439281877209412,0.7159372596176593
+Monetary Tightening,interest_rate,1,2,crude_oil,-1.8164669833934932,-0.17481208747591134
+Monetary Tightening,interest_rate,1,3,crude_oil,-4.011107266720169,-0.3860185958762643
+Monetary Tightening,interest_rate,1,4,crude_oil,-2.4639145677764067,-0.2371207695449734
+Monetary Tightening,interest_rate,1,5,crude_oil,-1.0711254208492376,-0.10308234197428684
+Monetary Tightening,interest_rate,1,6,crude_oil,-0.501736481565394,-0.048285822152081194
+Monetary Tightening,interest_rate,1,7,crude_oil,-0.3278194343604664,-0.031548495050907024
+Monetary Tightening,interest_rate,1,8,crude_oil,-0.2407108767237373,-0.023165392612653865
+Monetary Tightening,interest_rate,1,9,crude_oil,-0.1645252441353788,-0.01583348424866974
+Monetary Tightening,interest_rate,1,10,crude_oil,-0.10400934334498939,-0.01000959037150728
+Monetary Tightening,interest_rate,1,11,crude_oil,-0.0640124711628765,-0.006160394772256616
+Monetary Tightening,interest_rate,1,12,crude_oil,-0.03990414825556093,-0.0038402720882220027
+Monetary Tightening,interest_rate,1,0,brent_oil,0.0,0.0
+Monetary Tightening,interest_rate,1,1,brent_oil,5.72797174387723,0.5515545818820495
+Monetary Tightening,interest_rate,1,2,brent_oil,-1.4624598124051134,-0.1408223445258133
+Monetary Tightening,interest_rate,1,3,brent_oil,-3.9038940556444515,-0.37591153550546297
+Monetary Tightening,interest_rate,1,4,brent_oil,-2.5130866912682652,-0.24198870755908536
+Monetary Tightening,interest_rate,1,5,brent_oil,-1.0982104680586646,-0.10574825481219577
+Monetary Tightening,interest_rate,1,6,brent_oil,-0.49183278359292426,-0.04735928133731628
+Monetary Tightening,interest_rate,1,7,brent_oil,-0.3103541224373732,-0.02988444180425494
+Monetary Tightening,interest_rate,1,8,brent_oil,-0.22938995715410157,-0.02208828666819337
+Monetary Tightening,interest_rate,1,9,brent_oil,-0.15904123608644513,-0.01531430782029076
+Monetary Tightening,interest_rate,1,10,brent_oil,-0.1012591861333916,-0.009750391686065637
+Monetary Tightening,interest_rate,1,11,brent_oil,-0.06229379345756266,-0.005998358361501922
+Monetary Tightening,interest_rate,1,12,brent_oil,-0.03870932616884487,-0.0037273763148037483
+Monetary Tightening,interest_rate,1,0,usd_inr,0.0,0.0
+Monetary Tightening,interest_rate,1,1,usd_inr,-0.09542157830424715,-0.058036897187649275
+Monetary Tightening,interest_rate,1,2,usd_inr,0.029126807573971247,0.017715380175175467
+Monetary Tightening,interest_rate,1,3,usd_inr,0.17668659854833074,0.10746355422553852
+Monetary Tightening,interest_rate,1,4,usd_inr,0.153947359065644,0.09363319292325344
+Monetary Tightening,interest_rate,1,5,usd_inr,0.07593143647399878,0.04618268792307164
+Monetary Tightening,interest_rate,1,6,usd_inr,0.028169289581009754,0.017133002747549572
+Monetary Tightening,interest_rate,1,7,usd_inr,0.012156402017183437,0.0073937139437527544
+Monetary Tightening,interest_rate,1,8,usd_inr,0.008376493341323253,0.005094714334878785
+Monetary Tightening,interest_rate,1,9,usd_inr,0.0064591228544667425,0.0039285395996263555
+Monetary Tightening,interest_rate,1,10,usd_inr,0.004453245907046239,0.002708533850011355
+Monetary Tightening,interest_rate,1,11,usd_inr,0.002789609926604285,0.0016966844122800748
+Monetary Tightening,interest_rate,1,12,usd_inr,0.0017010503686062306,0.0010346054541147595
+Monetary Tightening,interest_rate,1,0,inflation,0.0,0.0
+Monetary Tightening,interest_rate,1,1,inflation,0.13921529341208502,0.45831700403264997
+Monetary Tightening,interest_rate,1,2,inflation,0.13600391213929197,0.44774466957370246
+Monetary Tightening,interest_rate,1,3,inflation,0.027336969001777414,0.08999727993347337
+Monetary Tightening,interest_rate,1,4,inflation,-0.02884126669262013,-0.09494964683183897
+Monetary Tightening,interest_rate,1,5,inflation,-0.02841351059492422,-0.09354141151266054
+Monetary Tightening,interest_rate,1,6,inflation,-0.014462528280996543,-0.047612747637310986
+Monetary Tightening,interest_rate,1,7,inflation,-0.0059853776856930874,-0.019704734312420015
+Monetary Tightening,interest_rate,1,8,inflation,-0.0030366256599716783,-0.009997013551717112
+Monetary Tightening,interest_rate,1,9,inflation,-0.0021162393339907485,-0.006966967835205484
+Monetary Tightening,interest_rate,1,10,inflation,-0.0015373866281469088,-0.005061300494956849
+Monetary Tightening,interest_rate,1,11,inflation,-0.0010235802591807978,-0.0033697751610239596
+Monetary Tightening,interest_rate,1,12,inflation,-0.0006382862329495258,-0.0021013311600384713
+Monetary Tightening,interest_rate,1,0,unemployment,0.0,0.0
+Monetary Tightening,interest_rate,1,1,unemployment,-1.2241478839859417,-1.7446950938700256
+Monetary Tightening,interest_rate,1,2,unemployment,-0.7663803506697503,-1.0922700233718319
+Monetary Tightening,interest_rate,1,3,unemployment,-0.3214745472307629,-0.45817590561961963
+Monetary Tightening,interest_rate,1,4,unemployment,-0.15715127570795193,-0.22397707279476717
+Monetary Tightening,interest_rate,1,5,unemployment,-0.10991422837676776,-0.1566533075816341
+Monetary Tightening,interest_rate,1,6,unemployment,-0.08154018844172317,-0.11621370962492761
+Monetary Tightening,interest_rate,1,7,unemployment,-0.05483487099938371,-0.07815242885043389
+Monetary Tightening,interest_rate,1,8,unemployment,-0.03415745503275938,-0.04868230790931605
+Monetary Tightening,interest_rate,1,9,unemployment,-0.020932062193170155,-0.02983305096610829
+Monetary Tightening,interest_rate,1,10,unemployment,-0.013090298765629779,-0.018656716506605837
+Monetary Tightening,interest_rate,1,11,unemployment,-0.008350126085841103,-0.011900869335922815
+Monetary Tightening,interest_rate,1,12,unemployment,-0.005348545586246105,-0.007622919882260668
+Monetary Tightening,interest_rate,1,0,interest_rate,1.0,5.815983225204584
+Monetary Tightening,interest_rate,1,1,interest_rate,0.6863345299857497,3.991710113275793
+Monetary Tightening,interest_rate,1,2,interest_rate,0.4280811642746394,2.4897128704473506
+Monetary Tightening,interest_rate,1,3,interest_rate,0.25924926979401797,1.507789404268546
+Monetary Tightening,interest_rate,1,4,interest_rate,0.15908312206239497,0.9252247693280624
+Monetary Tightening,interest_rate,1,5,interest_rate,0.1006999501112492,0.5856692206259638
+Monetary Tightening,interest_rate,1,6,interest_rate,0.06472434042243425,0.37643567815930856
+Monetary Tightening,interest_rate,1,7,interest_rate,0.04147658551846095,0.24122712561413226
+Monetary Tightening,interest_rate,1,8,interest_rate,0.02636757904603727,0.15335339742100865
+Monetary Tightening,interest_rate,1,9,interest_rate,0.016695209127102158,0.09709905622450861
+Monetary Tightening,interest_rate,1,10,interest_rate,0.010576436515255472,0.06151237735516705
+Monetary Tightening,interest_rate,1,11,interest_rate,0.006712876414538315,0.039041976619826335
+Monetary Tightening,interest_rate,1,12,interest_rate,0.004264854885809121,0.024804324473797656

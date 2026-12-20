@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="coefficient" attr.type="float" />
+  <key id="d0" for="edge" attr.name="weight" attr.type="float" />
+  <graph edgedefault="directed">
+    <node id="crude_oil" />
+    <node id="brent_oil" />
+    <node id="usd_inr" />
+    <node id="inflation" />
+    <node id="unemployment" />
+    <node id="interest_rate" />
+    <edge source="crude_oil" target="brent_oil">
+      <data key="d0">0.4034997690880216</data>
+      <data key="d1">0.4034997690880216</data>
+    </edge>
+    <edge source="crude_oil" target="inflation">
+      <data key="d0">0.12289614128871547</data>
+      <data key="d1">0.12289614128871547</data>
+    </edge>
+    <edge source="crude_oil" target="unemployment">
+      <data key="d0">0.28518038958669895</data>
+      <data key="d1">-0.28518038958669895</data>
+    </edge>
+    <edge source="crude_oil" target="interest_rate">
+      <data key="d0">0.14399463904994353</data>
+      <data key="d1">-0.14399463904994353</data>
+    </edge>
+    <edge source="brent_oil" target="crude_oil">
+      <data key="d0">0.10021062150745572</data>
+      <data key="d1">0.10021062150745572</data>
+    </edge>
+    <edge source="brent_oil" target="inflation">
+      <data key="d0">0.2966593587450734</data>
+      <data key="d1">0.2966593587450734</data>
+    </edge>
+    <edge source="brent_oil" target="interest_rate">
+      <data key="d0">0.24860882527417416</data>
+      <data key="d1">0.24860882527417416</data>
+    </edge>
+    <edge source="usd_inr" target="brent_oil">
+      <data key="d0">0.1291756228990621</data>
+      <data key="d1">-0.1291756228990621</data>
+    </edge>
+    <edge source="usd_inr" target="inflation">
+      <data key="d0">0.1340778623456871</data>
+      <data key="d1">-0.1340778623456871</data>
+    </edge>
+    <edge source="inflation" target="crude_oil">
+      <data key="d0">0.1047395634919879</data>
+      <data key="d1">-0.1047395634919879</data>
+    </edge>
+    <edge source="inflation" target="brent_oil">
+      <data key="d0">0.14514133297063903</data>
+      <data key="d1">-0.14514133297063903</data>
+    </edge>
+    <edge source="inflation" target="usd_inr">
+      <data key="d0">0.11433424752775743</data>
+      <data key="d1">0.11433424752775743</data>
+    </edge>
+    <edge source="unemployment" target="crude_oil">
+      <data key="d0">0.5240580905235134</data>
+      <data key="d1">0.5240580905235134</data>
+    </edge>
+    <edge source="unemployment" target="brent_oil">
+      <data key="d0">0.43278449735310004</data>
+      <data key="d1">0.43278449735310004</data>
+    </edge>
+    <edge source="unemployment" target="inflation">
+      <data key="d0">0.135139749168119</data>
+      <data key="d1">0.135139749168119</data>
+    </edge>
+    <edge source="unemployment" target="interest_rate">
+      <data key="d0">0.1406472781011729</data>
+      <data key="d1">0.1406472781011729</data>
+    </edge>
+    <edge source="interest_rate" target="crude_oil">
+      <data key="d0">0.12309823324713516</data>
+      <data key="d1">0.12309823324713516</data>
+    </edge>
+    <edge source="interest_rate" target="unemployment">
+      <data key="d0">0.29998282772018375</data>
+      <data key="d1">-0.29998282772018375</data>
+    </edge>
+  </graph>
+</graphml>
