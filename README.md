@@ -1,5 +1,7 @@
 # 🦋 Butterfly AI
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-red)](https://butterflyaiapp.streamlit.app)
+
 ### One Event. A Thousand Consequences.
 
 An interactive economic intelligence and scenario simulation
